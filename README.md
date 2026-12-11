@@ -1,27 +1,27 @@
-# Banco de ejercicios de Matemáticas para IA
+# Mathematics for AI Exercise Bank
 
-**Matemáticas para Inteligencia Artificial**  
-Maestría en Inteligencia Artificial, Universidad Politécnica Metropolitana de Hidalgo.
+**Mathematics for Artificial Intelligence**  
+Master's program in Artificial Intelligence, Universidad Politécnica Metropolitana de Hidalgo.
 
-**Autores:** Luis David Gonzalez Romero y Diego Alberto Ortega Carreto  
-**Docente:** Dr. Francisco Rafael Trejo Macotela  
-**Fecha:** 11 de diciembre de 2026  
-**Reporte:** [Banco de ejercicios en PDF](Banco_de_ejercicios_Matematicas_IA.pdf)
+**Authors:** Luis David Gonzalez Romero and Diego Alberto Ortega Carreto  
+**Instructor:** Dr. Francisco Rafael Trejo Macotela  
+**Date:** December 11, 2026  
+**Report:** [Exercise Bank (PDF)](Banco_de_ejercicios_Matematicas_IA.pdf)
 
-## Propósito
+## Purpose
 
-Integrar y resolver 119 ejercicios de los diez equipos de la asignatura, con fundamentos, desarrollo matemático, comprobaciones en Python y representaciones gráficas. La práctica concluye con un caso de optimización aplicado a la clasificación de dígitos. Del Equipo 9 se desarrolla un ejercicio por cada bloque temático, según sus instrucciones.
+This report brings together solutions to 119 exercises from the course's ten teams, including theoretical foundations, mathematical derivations, Python checks, and visualizations. It concludes with an optimization case study applied to digit classification. As specified in Team 9's instructions, one exercise is developed from each thematic block.
 
-## Temario
+## Topics
 
-1. **Equipo 1. Grafos I:** grados, matrices de adyacencia, bipartición, Laplaciano, centralidad, PageRank, grafos aleatorios, proyección, puentes y agrupación.
-2. **Equipo 2. Algoritmos de grafos:** BFS, DFS, orden topológico, Dijkstra, Bellman--Ford, Floyd--Warshall, árboles de expansión mínima, ciclos hamiltonianos y TSP.
-3. **Equipo 3. Series y transformadas de Fourier:** series, transformada continua, DFT y FFT, convolución, DCT y espectro de potencia.
-4. **Equipo 4. Teoría de la información:** entropía, compresión, Huffman, perplejidad, divergencias, Wasserstein, ELBO, canales y capacidad.
-5. **Equipo 5. Modelos estocásticos:** caminatas y AR(1), cadenas de Markov, Poisson, ARIMA, HMM, MDP, filtro de Kalman y difusión.
-6. **Equipo 6. Optimización para IA:** gradiente y Hessiano, Jacobiana, SGD, Momentum, RMSprop, Adam, Newton, BFGS y restricciones.
-7. **Equipo 7. Sistemas lineales:** eliminación de Gauss, factorización LU, Jacobi, Gauss--Seidel, gradiente conjugado y condicionamiento.
-8. **Equipo 8. Muestreo, filtrado y wavelets:** Nyquist, aliasing, filtros FIR e IIR, STFT, transformada wavelet y denoising.
-9. **Equipo 9. Regresión y métricas:** ocho ejercicios seleccionados, uno por bloque temático, sobre regresión, regularización, validación y evaluación.
-10. **Equipo 10. Ecuaciones no lineales:** bisección, punto fijo, Newton, secante, orden de convergencia y estimación de máxima verosimilitud.
-11. **Caso práctico 05. Optimización para IA:** clasificación de dígitos y comparación de optimizadores.
+1. **Team 1. Graph Theory I:** degrees, adjacency matrices, bipartite graphs, the Laplacian, centrality, PageRank, random graphs, projections, bridges, and clustering.
+2. **Team 2. Graph Algorithms:** BFS, DFS, topological sorting, Dijkstra, Bellman--Ford, Floyd--Warshall, minimum spanning trees, Hamiltonian cycles, and the traveling salesperson problem (TSP).
+3. **Team 3. Fourier Series and Transforms:** Fourier series, the continuous transform, DFT and FFT, convolution, DCT, and power spectra.
+4. **Team 4. Information Theory:** entropy, compression, Huffman coding, perplexity, divergences, Wasserstein distance, ELBO, channels, and capacity.
+5. **Team 5. Stochastic Models:** random walks and AR(1), Markov chains, Poisson processes, ARIMA, HMM, MDP, Kalman filtering, and diffusion.
+6. **Team 6. Optimization for AI:** gradients and Hessians, Jacobians, SGD, Momentum, RMSprop, Adam, Newton's method, BFGS, and constraints.
+7. **Team 7. Linear Systems:** Gaussian elimination, LU factorization, Jacobi, Gauss--Seidel, conjugate gradients, and conditioning.
+8. **Team 8. Sampling, Filtering, and Wavelets:** Nyquist, aliasing, FIR and IIR filters, STFT, wavelet transforms, and denoising.
+9. **Team 9. Regression and Metrics:** eight selected exercises, one from each thematic block, covering regression, regularization, validation, and evaluation.
+10. **Team 10. Nonlinear Equations:** bisection, fixed-point iteration, Newton's method, the secant method, convergence order, and maximum-likelihood estimation.
+11. **Case Study 05. Optimization for AI:** digit classification and optimizer comparison.
