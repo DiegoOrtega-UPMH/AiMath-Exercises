@@ -1,12 +1,10 @@
-# Mathematics for AI Exercise Bank
-
 **Mathematics for Artificial Intelligence**  
-Master's program in Artificial Intelligence, Universidad Politécnica Metropolitana de Hidalgo.
+**Topic:** Exercise Bank
 
 **Authors:** Luis David Gonzalez Romero and Diego Alberto Ortega Carreto  
 **Instructor:** Dr. Francisco Rafael Trejo Macotela  
-**Date:** December 11, 2026  
-**Report:** [Exercise Bank (PDF)](Banco_de_ejercicios_Matematicas_IA.pdf)
+**Submission date:**December 11, 2026 
+
 
 ## Purpose
 
