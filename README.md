@@ -3,7 +3,7 @@
 
 **Authors:** Luis David Gonzalez Romero and Diego Alberto Ortega Carreto  
 **Instructor:** Dr. Francisco Rafael Trejo Macotela  
-**Submission date:**December 11, 2026 
+**Submission date:** December 11, 2026 
 
 
 ## Purpose
